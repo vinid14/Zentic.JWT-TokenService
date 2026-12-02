@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: JWT-Token
+  datasource:
+    url: jdbc:postgresql://localhost:5432/<DB_NAME>
+    username: <USERNAME>
+    password: <PASSWORD>
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
